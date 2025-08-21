@@ -1,0 +1,11 @@
+Testing commit to stage branch
+
+remove all earlier files in repo
+
+git checkout -b stage
+
+git add stage.txt
+
+git commit -m "initial commit to stage branch"
+
+git push -u origin stage
